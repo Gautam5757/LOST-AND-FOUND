@@ -16,7 +16,7 @@ function About(){
         </p>
         <footer>
             <p>Copyright &copy; 2023</p>
-            <p>Designed and Built by <a href="https://arjuncvinod.me">Arjun C Vinod</a></p>
+            <p>Designed and Built by <a href=""> <span>Gautam</span> </a></p>
         </footer>
       </section>
       
